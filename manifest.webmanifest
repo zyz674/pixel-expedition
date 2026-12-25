@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "像素远征 · Pixel Expedition",
+  "short_name": "像素远征",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#381829",
+  "theme_color": "#381829",
+  "icons": [
+    {
+      "src": "app.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
